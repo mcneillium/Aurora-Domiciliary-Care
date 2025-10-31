@@ -1,0 +1,78 @@
+ComplaintID,ClientID,CommissionerLocality,DateReceived,Category,Severity,Status,ResolvedDate
+CMP00001,C040,Antrim/Ballymena,24/06/2025,Billing,High,Closed,08/07/2025
+CMP00002,C039,Antrim/Ballymena,22/07/2025,Billing,High,Closed,28/07/2025
+CMP00003,C039,Antrim/Ballymena,08/07/2025,Staff Conduct,Moderate,Closed,11/07/2025
+CMP00004,C184,East Antrim,09/08/2025,Service Quality,High,Closed,17/08/2025
+CMP00005,C014,East Antrim,13/07/2025,Billing,High,Closed,29/07/2025
+CMP00006,C091,East Antrim,26/06/2025,Billing,Moderate,Closed,21/07/2025
+CMP00007,C091,East Antrim,15/06/2025,Billing,Low,In Review,
+CMP00008,C166,Causeway,06/07/2025,Billing,High,Open,
+CMP00009,C045,Antrim/Ballymena,07/06/2025,Punctuality,Moderate,Closed,14/06/2025
+CMP00010,C005,East Antrim,14/06/2025,Service Quality,Low,Closed,05/07/2025
+CMP00011,C005,East Antrim,03/08/2025,Communication,High,Closed,10/08/2025
+CMP00012,C058,East Antrim,04/08/2025,Service Quality,Low,In Review,
+CMP00013,C150,East Antrim,28/07/2025,Staff Conduct,Moderate,Closed,05/08/2025
+CMP00014,C150,East Antrim,07/08/2025,Communication,High,Closed,04/09/2025
+CMP00015,C128,Antrim/Ballymena,20/08/2025,Staff Conduct,High,Open,
+CMP00016,C128,Antrim/Ballymena,23/06/2025,Staff Conduct,High,Closed,08/07/2025
+CMP00017,C201,East Antrim,01/08/2025,Staff Conduct,Moderate,Closed,08/08/2025
+CMP00018,C250,Antrim/Ballymena,26/06/2025,Communication,Moderate,Closed,18/07/2025
+CMP00019,C061,Antrim/Ballymena,20/08/2025,Service Quality,Moderate,Closed,04/09/2025
+CMP00020,C133,Mid Ulster,09/06/2025,Staff Conduct,High,Closed,20/06/2025
+CMP00021,C265,Causeway,20/08/2025,Communication,Low,Closed,30/08/2025
+CMP00022,C265,Causeway,17/06/2025,Service Quality,Low,Closed,14/07/2025
+CMP00023,C159,Mid Ulster,13/08/2025,Punctuality,Moderate,In Review,
+CMP00024,C038,Mid Ulster,11/08/2025,Service Quality,Moderate,Open,
+CMP00025,C038,Mid Ulster,03/07/2025,Punctuality,High,In Review,
+CMP00026,C168,Mid Ulster,11/06/2025,Communication,Moderate,Closed,04/07/2025
+CMP00027,C063,Causeway,02/07/2025,Staff Conduct,High,In Review,
+CMP00028,C090,Causeway,10/06/2025,Billing,High,Open,
+CMP00029,C090,Causeway,02/08/2025,Punctuality,High,Closed,30/08/2025
+CMP00030,C070,Mid Ulster,13/08/2025,Billing,Low,Open,
+CMP00031,C221,East Antrim,12/08/2025,Billing,High,Closed,22/08/2025
+CMP00032,C223,East Antrim,19/06/2025,Punctuality,Moderate,In Review,
+CMP00033,C224,Mid Ulster,17/06/2025,Punctuality,High,In Review,
+CMP00034,C224,Mid Ulster,14/08/2025,Communication,Low,Open,
+CMP00035,C106,East Antrim,19/06/2025,Staff Conduct,High,Closed,29/06/2025
+CMP00036,C016,East Antrim,14/08/2025,Communication,Low,Closed,10/09/2025
+CMP00037,C192,Causeway,20/06/2025,Communication,High,Closed,18/07/2025
+CMP00038,C052,Mid Ulster,25/07/2025,Staff Conduct,Moderate,Open,
+CMP00039,C032,Mid Ulster,23/06/2025,Billing,Moderate,Open,
+CMP00040,C147,East Antrim,20/07/2025,Communication,Moderate,Closed,06/08/2025
+CMP00041,C147,East Antrim,02/08/2025,Service Quality,High,Closed,19/08/2025
+CMP00042,C292,East Antrim,22/07/2025,Service Quality,High,Closed,02/08/2025
+CMP00043,C292,East Antrim,05/08/2025,Punctuality,Moderate,In Review,
+CMP00044,C072,East Antrim,19/08/2025,Billing,Moderate,Open,
+CMP00045,C072,East Antrim,01/08/2025,Staff Conduct,Moderate,Closed,20/08/2025
+CMP00046,C149,Antrim/Ballymena,12/08/2025,Staff Conduct,High,Closed,04/09/2025
+CMP00047,C149,Antrim/Ballymena,03/08/2025,Service Quality,Moderate,Closed,08/08/2025
+CMP00048,C104,Causeway,03/07/2025,Staff Conduct,High,Closed,15/07/2025
+CMP00049,C054,East Antrim,07/06/2025,Service Quality,High,Open,
+CMP00050,C219,Causeway,11/07/2025,Staff Conduct,High,Closed,06/08/2025
+CMP00051,C219,Causeway,30/06/2025,Punctuality,Low,Open,
+CMP00052,C176,Causeway,14/07/2025,Communication,Moderate,Open,
+CMP00053,C022,Mid Ulster,09/08/2025,Billing,Low,Closed,22/08/2025
+CMP00054,C105,East Antrim,01/08/2025,Communication,Moderate,Open,
+CMP00055,C105,East Antrim,06/06/2025,Staff Conduct,Moderate,Closed,16/06/2025
+CMP00056,C100,East Antrim,23/07/2025,Billing,Low,Closed,12/08/2025
+CMP00057,C018,Causeway,14/08/2025,Punctuality,Low,Open,
+CMP00058,C018,Causeway,17/08/2025,Staff Conduct,Low,Open,
+CMP00059,C268,East Antrim,22/06/2025,Communication,Moderate,Closed,11/07/2025
+CMP00060,C181,Causeway,10/07/2025,Billing,High,Closed,15/07/2025
+CMP00061,C286,Causeway,02/08/2025,Communication,Moderate,Closed,22/08/2025
+CMP00062,C286,Causeway,07/06/2025,Service Quality,Low,Closed,22/06/2025
+CMP00063,C189,East Antrim,04/07/2025,Staff Conduct,Low,Closed,31/07/2025
+CMP00064,C189,East Antrim,02/08/2025,Billing,High,Closed,14/08/2025
+CMP00065,C089,Causeway,07/08/2025,Staff Conduct,High,Closed,19/08/2025
+CMP00066,C089,Causeway,01/07/2025,Communication,Moderate,Closed,28/07/2025
+CMP00067,C084,Causeway,10/08/2025,Communication,Moderate,Closed,26/08/2025
+CMP00068,C084,Causeway,15/07/2025,Communication,High,In Review,
+CMP00069,C198,Causeway,12/07/2025,Punctuality,High,Closed,16/07/2025
+CMP00070,C198,Causeway,14/08/2025,Communication,High,Closed,18/08/2025
+CMP00071,C293,East Antrim,23/07/2025,Staff Conduct,Low,Open,
+CMP00072,C296,Antrim/Ballymena,09/08/2025,Billing,Low,Closed,16/08/2025
+CMP00073,C233,East Antrim,12/08/2025,Billing,High,Open,
+CMP00074,C233,East Antrim,19/06/2025,Communication,High,Closed,07/07/2025
+CMP00075,C110,Causeway,10/07/2025,Service Quality,High,Closed,06/08/2025
+CMP00076,C287,Mid Ulster,21/07/2025,Billing,Moderate,Open,
+CMP00077,C287,Mid Ulster,24/06/2025,Staff Conduct,Low,Closed,20/07/2025

@@ -1,0 +1,206 @@
+IncidentID,ClientID,Date,Category,Severity,ReportedByStaffID,Outcome,NHSCT_Region
+I00001,C067,2025-07-24,Safeguarding,Moderate,S057,Investigation,Northern
+I00002,C240,2025-07-20,Pressure Care,High,S048,Minor Harm,Northern
+I00003,C240,2025-08-21,Pressure Care,Moderate,S006,Training Review,Northern
+I00004,C251,2025-08-07,Falls,Low,S059,Policy Update,Northern
+I00005,C251,2025-07-20,Behavioural,High,S031,Policy Update,Northern
+I00006,C225,2025-07-14,Safeguarding,Moderate,S013,Policy Update,Northern
+I00007,C225,2025-08-23,Pressure Care,Critical,S024,Training Review,Northern
+I00008,C025,2025-08-22,Pressure Care,Low,S003,Investigation,Northern
+I00009,C025,2025-07-27,Falls,Moderate,S058,Training Review,Northern
+I00010,C287,2025-08-18,Falls,High,S002,Training Review,Northern
+I00011,C287,2025-08-14,Pressure Care,Moderate,S048,Minor Harm,Northern
+I00012,C235,2025-07-18,Pressure Care,Low,S003,No Harm,Northern
+I00013,C235,2025-08-21,Environmental,Low,S034,Training Review,Northern
+I00014,C234,2025-08-05,Environmental,Critical,S038,Training Review,Northern
+I00015,C050,2025-07-26,Environmental,Critical,S060,Investigation,Northern
+I00016,C050,2025-07-12,Medication,Low,S060,Minor Harm,Northern
+I00017,C050,2025-08-21,Medication,Moderate,S017,No Harm,Northern
+I00018,C294,2025-08-20,Safeguarding,Moderate,S017,Investigation,Northern
+I00019,C294,2025-08-04,Environmental,Low,S019,Training Review,Northern
+I00020,C043,2025-07-21,Environmental,Low,S031,Minor Harm,Northern
+I00021,C141,2025-08-10,Falls,Low,S019,Training Review,Northern
+I00022,C175,2025-08-21,Pressure Care,Critical,S057,Minor Harm,Northern
+I00023,C175,2025-08-14,Safeguarding,Critical,S025,Minor Harm,Northern
+I00024,C175,2025-08-08,Environmental,Low,S044,Training Review,Northern
+I00025,C226,2025-07-28,Other,High,S021,Minor Harm,Northern
+I00026,C226,2025-08-13,Falls,Moderate,S005,Investigation,Northern
+I00027,C226,2025-08-02,Behavioural,Critical,S008,Policy Update,Northern
+I00028,C258,2025-08-01,Other,High,S033,Investigation,Northern
+I00029,C268,2025-07-31,Other,Low,S012,Policy Update,Northern
+I00030,C268,2025-08-24,Environmental,Critical,S040,Policy Update,Northern
+I00031,C133,2025-08-04,Behavioural,High,S028,Investigation,Northern
+I00032,C266,2025-07-18,Safeguarding,Low,S007,Investigation,Northern
+I00033,C266,2025-07-23,Medication,Low,S039,Policy Update,Northern
+I00034,C266,2025-08-17,Medication,High,S003,Investigation,Northern
+I00035,C044,2025-08-14,Falls,High,S031,No Harm,Northern
+I00036,C044,2025-08-14,Safeguarding,Moderate,S060,Minor Harm,Northern
+I00037,C044,2025-07-19,Pressure Care,High,S056,Minor Harm,Northern
+I00038,C274,2025-07-31,Pressure Care,High,S022,No Harm,Northern
+I00039,C299,2025-08-09,Safeguarding,Low,S021,Investigation,Northern
+I00040,C118,2025-08-03,Pressure Care,Low,S040,Policy Update,Northern
+I00041,C057,2025-07-21,Behavioural,Critical,S020,Training Review,Northern
+I00042,C057,2025-08-16,Falls,High,S060,Training Review,Northern
+I00043,C057,2025-08-22,Behavioural,Moderate,S002,Training Review,Northern
+I00044,C260,2025-08-20,Safeguarding,Critical,S009,Minor Harm,Northern
+I00045,C260,2025-08-13,Environmental,Critical,S041,Investigation,Northern
+I00046,C260,2025-08-03,Environmental,Critical,S057,Policy Update,Northern
+I00047,C051,2025-07-16,Medication,High,S026,No Harm,Northern
+I00048,C061,2025-07-18,Behavioural,Critical,S026,Policy Update,Northern
+I00049,C061,2025-08-12,Environmental,Low,S016,No Harm,Northern
+I00050,C061,2025-07-28,Falls,Moderate,S054,Policy Update,Northern
+I00051,C160,2025-07-23,Environmental,Moderate,S039,Minor Harm,Northern
+I00052,C091,2025-07-28,Medication,Critical,S013,Policy Update,Northern
+I00053,C091,2025-07-20,Other,High,S039,Policy Update,Northern
+I00054,C091,2025-08-12,Medication,Low,S060,Policy Update,Northern
+I00055,C068,2025-08-14,Medication,Critical,S049,No Harm,Northern
+I00056,C128,2025-08-18,Environmental,High,S041,Minor Harm,Northern
+I00057,C195,2025-07-24,Medication,High,S021,No Harm,Northern
+I00058,C195,2025-08-01,Pressure Care,Low,S047,Minor Harm,Northern
+I00059,C195,2025-07-26,Environmental,Critical,S034,Minor Harm,Northern
+I00060,C171,2025-07-14,Behavioural,High,S006,No Harm,Northern
+I00061,C171,2025-08-24,Safeguarding,Low,S044,Investigation,Northern
+I00062,C171,2025-07-17,Safeguarding,High,S035,Minor Harm,Northern
+I00063,C236,2025-08-11,Medication,Critical,S040,No Harm,Northern
+I00064,C236,2025-07-30,Pressure Care,Low,S004,Policy Update,Northern
+I00065,C063,2025-08-11,Other,Moderate,S042,Minor Harm,Northern
+I00066,C063,2025-08-01,Environmental,High,S050,Minor Harm,Northern
+I00067,C230,2025-07-31,Behavioural,High,S022,Investigation,Northern
+I00068,C230,2025-07-23,Environmental,High,S007,Training Review,Northern
+I00069,C230,2025-08-21,Other,Critical,S058,Minor Harm,Northern
+I00070,C049,2025-08-15,Medication,Moderate,S021,No Harm,Northern
+I00071,C049,2025-07-29,Safeguarding,Low,S018,Minor Harm,Northern
+I00072,C022,2025-08-14,Environmental,High,S056,Policy Update,Northern
+I00073,C099,2025-07-28,Falls,Low,S042,No Harm,Northern
+I00074,C094,2025-08-12,Behavioural,Critical,S050,No Harm,Northern
+I00075,C124,2025-08-05,Behavioural,High,S016,Policy Update,Northern
+I00076,C198,2025-07-30,Safeguarding,Low,S031,Investigation,Northern
+I00077,C198,2025-08-06,Behavioural,Low,S023,Investigation,Northern
+I00078,C282,2025-08-15,Environmental,Critical,S044,Investigation,Northern
+I00079,C282,2025-08-13,Medication,High,S022,Investigation,Northern
+I00080,C196,2025-07-14,Behavioural,Moderate,S012,Policy Update,Northern
+I00081,C196,2025-08-23,Pressure Care,Low,S054,Investigation,Northern
+I00082,C062,2025-07-25,Behavioural,High,S017,Policy Update,Northern
+I00083,C062,2025-07-18,Medication,Low,S002,Training Review,Northern
+I00084,C062,2025-08-13,Environmental,Critical,S031,Minor Harm,Northern
+I00085,C256,2025-08-12,Environmental,Moderate,S022,No Harm,Northern
+I00086,C256,2025-07-22,Other,High,S036,Policy Update,Northern
+I00087,C256,2025-08-04,Falls,Critical,S031,Policy Update,Northern
+I00088,C237,2025-08-15,Environmental,Moderate,S003,No Harm,Northern
+I00089,C179,2025-08-12,Falls,Low,S037,No Harm,Northern
+I00090,C179,2025-07-11,Pressure Care,Low,S019,Investigation,Northern
+I00091,C216,2025-08-02,Safeguarding,High,S011,Investigation,Northern
+I00092,C216,2025-08-18,Medication,High,S045,No Harm,Northern
+I00093,C216,2025-08-16,Behavioural,Low,S050,Training Review,Northern
+I00094,C244,2025-07-16,Behavioural,High,S055,Training Review,Northern
+I00095,C244,2025-07-18,Environmental,Critical,S053,No Harm,Northern
+I00096,C244,2025-07-18,Environmental,Moderate,S032,Investigation,Northern
+I00097,C177,2025-08-20,Other,Low,S028,Policy Update,Northern
+I00098,C177,2025-07-24,Other,Low,S034,Minor Harm,Northern
+I00099,C177,2025-07-25,Medication,Critical,S015,Minor Harm,Northern
+I00100,C096,2025-07-21,Behavioural,Critical,S055,Training Review,Northern
+I00101,C096,2025-07-12,Falls,Low,S001,Policy Update,Northern
+I00102,C096,2025-07-12,Medication,Low,S035,No Harm,Northern
+I00103,C040,2025-08-09,Falls,High,S011,Policy Update,Northern
+I00104,C069,2025-08-05,Behavioural,Low,S020,Policy Update,Northern
+I00105,C293,2025-07-24,Pressure Care,Low,S044,Training Review,Northern
+I00106,C293,2025-07-15,Medication,Moderate,S018,Minor Harm,Northern
+I00107,C193,2025-07-25,Behavioural,High,S034,Minor Harm,Northern
+I00108,C193,2025-08-12,Environmental,Moderate,S045,Minor Harm,Northern
+I00109,C026,2025-08-16,Falls,Critical,S015,Policy Update,Northern
+I00110,C026,2025-07-13,Other,High,S036,Training Review,Northern
+I00111,C026,2025-07-20,Environmental,Low,S023,Minor Harm,Northern
+I00112,C291,2025-07-22,Pressure Care,High,S051,Training Review,Northern
+I00113,C194,2025-08-06,Falls,Low,S007,Training Review,Northern
+I00114,C220,2025-08-05,Behavioural,Moderate,S004,Minor Harm,Northern
+I00115,C220,2025-08-21,Behavioural,High,S012,No Harm,Northern
+I00116,C212,2025-08-10,Pressure Care,Low,S007,Investigation,Northern
+I00117,C103,2025-08-11,Safeguarding,Moderate,S049,Investigation,Northern
+I00118,C109,2025-07-30,Other,Critical,S047,Training Review,Northern
+I00119,C109,2025-08-21,Other,Moderate,S058,Policy Update,Northern
+I00120,C109,2025-08-14,Environmental,High,S017,No Harm,Northern
+I00121,C097,2025-07-17,Falls,Low,S024,Training Review,Northern
+I00122,C097,2025-07-24,Safeguarding,High,S053,Training Review,Northern
+I00123,C097,2025-08-13,Other,Critical,S011,Minor Harm,Northern
+I00124,C295,2025-08-14,Medication,Critical,S041,Training Review,Northern
+I00125,C295,2025-07-12,Other,Moderate,S029,Policy Update,Northern
+I00126,C012,2025-08-15,Medication,High,S037,Minor Harm,Northern
+I00127,C012,2025-08-18,Other,High,S031,Training Review,Northern
+I00128,C012,2025-07-24,Falls,Critical,S036,Investigation,Northern
+I00129,C107,2025-08-03,Pressure Care,Critical,S045,Policy Update,Northern
+I00130,C107,2025-08-05,Environmental,Critical,S055,Policy Update,Northern
+I00131,C107,2025-08-17,Pressure Care,Low,S030,Training Review,Northern
+I00132,C187,2025-07-19,Pressure Care,Moderate,S024,Policy Update,Northern
+I00133,C187,2025-07-29,Pressure Care,Low,S029,Investigation,Northern
+I00134,C108,2025-08-14,Safeguarding,High,S007,Minor Harm,Northern
+I00135,C108,2025-08-05,Medication,Moderate,S034,Training Review,Northern
+I00136,C300,2025-07-11,Medication,Moderate,S038,Investigation,Northern
+I00137,C300,2025-07-25,Safeguarding,Moderate,S026,Policy Update,Northern
+I00138,C085,2025-08-15,Pressure Care,Critical,S056,No Harm,Northern
+I00139,C085,2025-08-06,Environmental,Moderate,S019,Policy Update,Northern
+I00140,C085,2025-07-15,Environmental,Critical,S013,No Harm,Northern
+I00141,C169,2025-08-20,Medication,Moderate,S059,No Harm,Northern
+I00142,C169,2025-07-13,Other,High,S022,Investigation,Northern
+I00143,C169,2025-08-19,Pressure Care,Critical,S002,No Harm,Northern
+I00144,C146,2025-07-27,Safeguarding,Low,S032,Investigation,Northern
+I00145,C146,2025-07-25,Other,Critical,S005,Investigation,Northern
+I00146,C116,2025-07-11,Environmental,High,S059,No Harm,Northern
+I00147,C290,2025-08-22,Behavioural,Moderate,S009,Minor Harm,Northern
+I00148,C007,2025-07-20,Safeguarding,Critical,S015,Investigation,Northern
+I00149,C007,2025-08-14,Pressure Care,High,S039,Policy Update,Northern
+I00150,C100,2025-07-26,Behavioural,Low,S030,Investigation,Northern
+I00151,C100,2025-07-28,Environmental,Moderate,S032,Minor Harm,Northern
+I00152,C120,2025-08-16,Falls,Low,S018,Training Review,Northern
+I00153,C120,2025-07-31,Falls,Moderate,S007,Minor Harm,Northern
+I00154,C120,2025-08-20,Other,Critical,S023,Training Review,Northern
+I00155,C222,2025-08-23,Falls,Moderate,S027,Policy Update,Northern
+I00156,C222,2025-08-09,Environmental,Critical,S006,Training Review,Northern
+I00157,C038,2025-08-06,Medication,Critical,S008,Minor Harm,Northern
+I00158,C038,2025-07-26,Behavioural,Moderate,S057,No Harm,Northern
+I00159,C233,2025-08-24,Other,Low,S055,No Harm,Northern
+I00160,C252,2025-08-05,Other,Moderate,S031,Training Review,Northern
+I00161,C252,2025-08-10,Pressure Care,Critical,S025,Policy Update,Northern
+I00162,C252,2025-07-28,Medication,Low,S039,Training Review,Northern
+I00163,C072,2025-07-21,Environmental,Moderate,S003,Minor Harm,Northern
+I00164,C072,2025-08-23,Behavioural,High,S006,Investigation,Northern
+I00165,C019,2025-08-16,Behavioural,Low,S014,Training Review,Northern
+I00166,C241,2025-07-27,Falls,Critical,S022,Training Review,Northern
+I00167,C150,2025-08-20,Safeguarding,Low,S034,No Harm,Northern
+I00168,C150,2025-08-12,Environmental,Moderate,S059,Training Review,Northern
+I00169,C150,2025-08-11,Other,Moderate,S014,Training Review,Northern
+I00170,C003,2025-08-10,Medication,High,S032,Investigation,Northern
+I00171,C003,2025-08-10,Falls,Low,S037,Minor Harm,Northern
+I00172,C003,2025-08-23,Other,Critical,S022,No Harm,Northern
+I00173,C089,2025-08-06,Falls,Low,S020,Policy Update,Northern
+I00174,C024,2025-07-18,Behavioural,High,S055,Training Review,Northern
+I00175,C004,2025-08-19,Falls,Low,S007,Minor Harm,Northern
+I00176,C004,2025-08-20,Medication,Critical,S038,No Harm,Northern
+I00177,C004,2025-07-11,Falls,Moderate,S005,Policy Update,Northern
+I00178,C056,2025-08-12,Behavioural,Low,S036,Training Review,Northern
+I00179,C056,2025-07-23,Safeguarding,Critical,S056,Policy Update,Northern
+I00180,C279,2025-07-30,Safeguarding,Low,S057,Training Review,Northern
+I00181,C155,2025-08-18,Other,Low,S003,Investigation,Northern
+I00182,C155,2025-08-02,Medication,High,S045,Policy Update,Northern
+I00183,C155,2025-07-21,Behavioural,Critical,S021,Training Review,Northern
+I00184,C076,2025-08-01,Falls,High,S048,Investigation,Northern
+I00185,C273,2025-07-24,Other,Low,S051,Training Review,Northern
+I00186,C273,2025-07-24,Safeguarding,Critical,S059,Training Review,Northern
+I00187,C084,2025-07-12,Medication,High,S011,Policy Update,Northern
+I00188,C084,2025-08-02,Falls,High,S044,Investigation,Northern
+I00189,C275,2025-07-27,Falls,Low,S054,Training Review,Northern
+I00190,C201,2025-08-21,Behavioural,High,S038,Training Review,Northern
+I00191,C201,2025-08-06,Environmental,Critical,S010,Training Review,Northern
+I00192,C201,2025-07-27,Behavioural,Critical,S030,Minor Harm,Northern
+I00193,C271,2025-07-31,Environmental,Critical,S051,Minor Harm,Northern
+I00194,C046,2025-08-01,Other,Low,S030,Policy Update,Northern
+I00195,C046,2025-08-16,Pressure Care,High,S001,Training Review,Northern
+I00196,C046,2025-08-05,Environmental,High,S048,Policy Update,Northern
+I00197,C267,2025-08-13,Behavioural,Low,S009,No Harm,Northern
+I00198,C267,2025-07-22,Pressure Care,Moderate,S036,Investigation,Northern
+I00199,C162,2025-07-31,Safeguarding,Moderate,S031,Minor Harm,Northern
+I00200,C162,2025-07-21,Falls,High,S039,No Harm,Northern
+I00201,C172,2025-07-20,Medication,High,S001,Minor Harm,Northern
+I00202,C172,2025-08-16,Other,Critical,S013,Policy Update,Northern
+I00203,C168,2025-07-20,Behavioural,High,S034,Investigation,Northern
+I00204,C029,2025-08-08,Other,Moderate,S022,Investigation,Northern
+I00205,C239,2025-08-12,Falls,High,S046,Policy Update,Northern
