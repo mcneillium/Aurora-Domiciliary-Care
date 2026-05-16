@@ -57,7 +57,7 @@ Visit-level analytics fields worth knowing about:
 These are the realism conventions a NI care-sector reviewer would check first. Several are violated in the current data (see Gotchas); these are the **target** rules.
 
 - **Postcodes** — `BT` area + district digits + space + inward code ending `digit+letter+letter` (e.g. `BT53 7AB`). Area number must match the town:
-  - BT36–BT40 — East Antrim (Carrickfergus BT38, Larne BT40, Greenisland/Whitehead/Newtownabbey side)
+  - BT36–BT40 — East Antrim (Carrickfergus BT38, Larne BT40, Greenisland/Whitehead). Newtownabbey (BT36/BT37) sits on the NHSCT/BHSCT boundary and is deliberately excluded from this dataset's clients (see commit fd40824 / B1).
   - BT41–BT44 — Antrim / Ballymena (Antrim BT41, Ballymena BT42–BT44; BT44 also covers Glens of Antrim)
   - BT45–BT46, BT79–BT80 — Mid Ulster (Magherafelt BT45, Maghera BT46, Cookstown BT80)
   - BT51–BT57 — Causeway (Coleraine BT51/BT52, Ballymoney BT53, Ballycastle/Moyle/Rathlin BT54, Portstewart BT55, Portrush BT56, Bushmills BT57)

@@ -9,7 +9,7 @@ You check the Aurora NHSCT dataset for NI-realism — not identity leakage (that
 ## Scope
 
 1. **BT postcode format and area.** A real UK postcode ends in `digit+letter+letter` (e.g. `BT53 7AB`). Flag any postcode ending in `digit+letter+digit` or otherwise malformed (wrong spacing, wrong length, missing inward code). Valid BT postcode areas are roughly BT1–BT94 with gaps. NHSCT footprint area-to-region map:
-   - BT36–BT40 — East Antrim (Carrickfergus BT38, Larne BT40, Greenisland/Whitehead/Newtownabbey)
+   - BT36–BT40 — East Antrim (Carrickfergus BT38, Larne BT40, Greenisland/Whitehead). Newtownabbey (BT36/BT37) is on the NHSCT/BHSCT boundary; deliberately absent from this dataset (see B1 / commit fd40824).
    - BT41–BT44 — Antrim / Ballymena (Antrim BT41, Ballymena BT42–BT44; BT44 also covers Glens of Antrim)
    - BT45–BT46, BT79–BT80 — Mid Ulster (Magherafelt BT45, Maghera BT46, Cookstown BT80)
    - BT51–BT57 — Causeway (Coleraine BT51/BT52, Ballymoney BT53, Ballycastle/Moyle/Rathlin BT54, Portstewart BT55, Portrush BT56, Bushmills BT57)
