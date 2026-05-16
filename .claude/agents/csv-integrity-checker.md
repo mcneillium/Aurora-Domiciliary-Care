@@ -37,7 +37,7 @@ The authoritative spec for what counts as a "gotcha" is `CLAUDE.md` § "Gotchas 
    - Postcodes must start with `BT`. Inward code must end `digit+letter+letter` (e.g. `BT53 7AB`); flag any ending in `digit+letter+digit`. Area number must match the town (see CLAUDE.md § NI domain rules for the area-to-region map).
    - Phone numbers should start with `028`.
    - Staff emails must end `@aurora.care`.
-   - `visits.MissType` (after roadmap QW4 lands) must be one of `None`, `Late`, `NoShow`. Flag any other value. Flag rows where `MissType="NoShow"` has `DurationMins>0` or a populated `ActualStart` — those are contradictions.
+   - `visits.MissType` must be one of `None`, `Late`, `NoShow`, `Cancelled`. Flag any other value. Flag rows where `MissType="NoShow"` has `DurationMins>0` or a populated `ActualStart`. Flag rows where `MissType="Cancelled"` does not have `Status="Cancelled"`. Flag rows where `MissType="None"` does not have `Status="Completed"`.
 5. **Anything that contradicts CLAUDE.md.** If CLAUDE.md says X and the data says not-X, flag it.
 
 ## Approach
