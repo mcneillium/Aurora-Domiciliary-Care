@@ -1,6 +1,0 @@
-MetricID,MetricName,Category,TargetValue,CurrentValue,Month,Status
-KPI001,Training Compliance,Workforce,95%,,2025-10,
-KPI002,Missed Visit Rate,Operations,<1%,,2025-10,
-KPI003,On-Time Visit Arrival,Operations,95%,,2025-10,
-KPI004,Client Satisfaction,Quality,90%,93%,2025-10,Green
-KPI005,Data Quality Score,Compliance,98%,,2025-10,

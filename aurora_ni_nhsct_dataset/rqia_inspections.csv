@@ -1,4 +1,4 @@
-InspectionID,InspectionDate,OutcomeRating,ComplianceScore,AreasOfImprovement,FollowUpDate,Region
-RQ2023NHSCT,2023-03-15,Good,89%,Training records management,2023-12-08,Northern HSCNI
-RQ2024NHSCT,2024-03-17,Good,90%,Medication audit trail,2024-12-03,Northern HSCNI
-RQ2025NHSCT,2025-11-20,Good,93%,Staff supervision records,2025-12-17,Northern HSCNI
+InspectionID,InspectionDate,OutcomeRating,ComplianceScore,AreasOfImprovement,FollowUpDate,Region,RegisteredProvider,RegisteredManager,InspectionType,LeadInspector,CareStandardsAssessed,ComplianceStatement
+RQ2023NHSCT,2023-03-15,Good,89%,Training records management,2023-12-08,Northern HSCNI,Aurora Domiciliary Care Ltd,Siobhán O'Hara,Announced,Mairéad McGinley,"4, 6, 12",Substantially Compliant
+RQ2024NHSCT,2024-03-17,Good,90%,Medication audit trail,2024-12-03,Northern HSCNI,Aurora Domiciliary Care Ltd,Siobhán O'Hara,Unannounced,Brendan Mac an tSaoir,"4, 7, 11",Substantially Compliant
+RQ2025NHSCT,2025-11-20,Good,93%,Staff supervision records,2025-12-17,Northern HSCNI,Aurora Domiciliary Care Ltd,Siobhán O'Hara,Unannounced,Aoife Ní Cheallaigh,"4, 11, 12",Compliant

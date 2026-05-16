@@ -8,7 +8,7 @@ A **portfolio/demo analytics project**, not an application. There is no build, l
 
 Three layers:
 
-1. **`aurora_ni_nhsct_dataset/`** — 17 CSVs that act as the source of truth, plus `aurora_nhsct.pbix` (the published Power BI model).
+1. **`aurora_ni_nhsct_dataset/`** — 16 CSVs that act as the source of truth, plus `aurora_nhsct.pbix` (the published Power BI model).
 2. **`Aurora_NI_Analyst_Toolkit.xlsx`** — Excel workbook with six tabs (Overview_KPIs, Operations, Runs_Rotas, Workforce, Finance, Compliance) showing the same data as static values plus charts. **Inert**: no formulas, defined names, data validations, macros, Power Query, or pivot tables — purely a presentation layer. Screenshots in `Screenshots/aurora_*_excel.png` show each tab. The `aurora_pq_editor.png` screenshot is from Power BI Desktop, not this workbook.
 3. **`Screenshots/`** — rendered views of the dashboards (`*_pbi.png`, `*_pbi_mobile.png`), Power Query editor (`aurora_pq_editor.png`), the model relationship diagram (`aurora_relationship_pbi.png`), and example DAX measures (`aurora_measure_example_*.png`). Use these as the reference for what the BI layer is supposed to look like — there is no other spec. `aurora_dashboard_ops_pbi_v1_draft.png` is an earlier-iteration draft of the Operations page retained alongside the current `aurora_dashboard_ops_pbi.png` for before/after comparison.
 
@@ -28,7 +28,7 @@ Visit-level analytics fields worth knowing about:
 - **Pay banding**: `Band` (Day/Evening/Night), `Weekend` (bool), `BandMultiplier` — drives the uplift logic mirrored in `remittance_returns`.
 - **ECM (Electronic Call Monitoring)**: `GPSCheckPassed`, `CallType` (AM/Lunch/Tea/Bed), `TravelMinutes`, `ActualStart` vs `PlannedStart`, `Missed`, `Verified`. These are the inputs to the QA and Ops dashboards.
 
-`kpi_metrics.csv` and `audits.csv` are sparse (5 / 8 rows); `rqia_inspections.csv` has just 3 rows — these are dimension/reference tables, not facts.
+`audits.csv` is sparse (8 rows); `rqia_inspections.csv` has 3 rows — these are dimension/reference tables, not facts. (`kpi_metrics.csv` was removed in B4 after `dashboard-spec-reader` confirmed it was isolated in the model with no measure dependencies; the headline KPI tiles compute via DAX from fact tables instead.)
 
 ## Gotchas that will bite you
 
@@ -45,8 +45,7 @@ Visit-level analytics fields worth knowing about:
   - `Cancelled` — Status=Cancelled (144 rows, `Reason` populated, ActualStart blank, planned non-occurrence)
 
   The `Missed` boolean column duplicates `Status` and is retained for backward compatibility.
-- **`rqia_inspections.OutcomeRating="Good"` is the wrong vocabulary register.** RQIA NI reports compliance using `Compliant` / `Substantially Compliant` / `Moving Towards Compliance` / `Not Compliant` against numbered NI Domiciliary Care Agencies Minimum Standards. The current 3-row table also has no inspector role, registered manager, registered provider, Standards referenced, or announced/unannounced split. Roadmap item C3 enriches the schema; until then, the Compliance & Quality dashboard narrative should not be taken at face value.
-- **`kpi_metrics.csv` has 4 of 5 `CurrentValue` cells empty.** Only KPI004 (Client Satisfaction) is populated. The headline "On-Time % (5 min)" tile on the Executive KPI dashboard renders as `--`. It is currently unclear whether the dashboard reads from this CSV or computes tiles directly via DAX — roadmap item C4 reconciles this before assuming the table is dead.
+- **`rqia_inspections` carries two vocabularies — use `ComplianceStatement`, not `OutcomeRating`.** B4/C3 added the schema RQIA-NI actually uses: `RegisteredProvider`, `RegisteredManager`, `LeadInspector`, `InspectionType` (Announced / Unannounced), `CareStandardsAssessed` (NI Domiciliary Care Agencies Minimum Standards numbers), and `ComplianceStatement` (four-tier RQIA scale: `Compliant` / `Substantially Compliant` / `Moving Towards Compliance` / `Not Compliant`). The legacy `OutcomeRating` column still reads `Good` on all 3 rows (CQC-style vocabulary) and `ComplianceScore` carries a numeric % (not standard RQIA output) — both retained for backward compatibility with the existing Compliance & Quality dashboard tile. Polish item P3 will re-point that tile onto `ComplianceStatement`. New measures and any honest RQIA narrative should reference `ComplianceStatement`. **Caveat**: the specific `CareStandardsAssessed` numbers (4, 6, 7, 11, 12) are plausible but not independently verified against the DHSSPS NI Domiciliary Care Agencies Minimum Standards document.
 - **`aurora.care` email domain on staff is load-bearing for the RLS demo** — don't normalise/change it.
 - **The `.pbix` is binary and ~1.1 MB.** Don't try to edit it as text. If asked about model changes, work from the screenshots (`aurora_relationship_pbi.png`, `aurora_tables_pbi.png`, `aurora_measure_example_*.png`) or ask the user to open Power BI Desktop.
 
