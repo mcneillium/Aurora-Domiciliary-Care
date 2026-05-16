@@ -32,12 +32,11 @@ Visit-level analytics fields worth knowing about:
 
 ## Gotchas that will bite you
 
-- **Mixed date formats across CSVs.** Three buckets:
-  - **ISO `YYYY-MM-DD`**: `audits`, `clients`, `incidents`, `rqia_inspections`, `runs`, `training_records.DateCompleted`, `training_records.ExpiresOn`.
-  - **`DD/MM/YYYY`**: `care_packages`, `complaints`, `expenses`, `mileage_claims`, `remittance_returns`, `rota_runs_detail`, `staff.StartDate`, `trust_payments`, `visits.VisitDate`.
-  - **`HH:MM` time strings (not dates)**: `visits.PlannedStart`, `visits.ActualStart` — stored as text, which is why measure DAX has to parse them (see `aurora_measure_example_1.png`).
+- **CSV dates are ISO `YYYY-MM-DD`; visit times are HH:MM strings.** Every date column across all CSVs is ISO since B3 (38,859 cells normalised across 9 files). Two things still worth knowing:
+  - `visits.PlannedStart` and `visits.ActualStart` are `HH:MM` time strings stored as text (not dates) — measure DAX still parses them with `LEFT(...,2)*60 + MID(...,4,2)` (see `aurora_measure_example_1.png`).
+  - `care_packages.EndDate` is blank on every active package (all 300 currently); `complaints.ResolvedDate` is blank for 27 Open / In Review complaints. Legitimate empties, not errors.
 
-  When editing Power Query steps or writing pandas/DAX, set the locale explicitly per source — don't trust auto-detect. The `aurora_pq_editor.png` screenshot shows how the existing model handles this. **Target state is ISO everywhere** (roadmap item C1) — until then, treat the bucket lists above as authoritative.
+  Power Query steps that specified `Locale = "en-GB"` for DD/MM parsing still work (ISO 8601 is unambiguous and accepted by every locale), but the locale parameter is no longer required for date parsing. If any step uses `Date.FromText` with a literal `"d/M/yyyy"` format string, update to `"yyyy-MM-dd"` or drop the format argument. The `aurora_pq_editor.png` screenshot may now be stale; consider re-capturing after the B3 refresh-check.
 - **`trust_payments.csv` has 6 trailing empty columns** in the header (`...Notes,,,,,,`). Real columns end at `Notes`. Any new Power Query against it needs to drop these or it'll widen the table.
 - **Use `visits.MissType` for honest no-show analysis, not `Status="Missed"`.** The `Status` column has three values (Completed / Missed / Cancelled) and packs multiple semantics into one: `Status="Missed"` mostly means **SLA breach with a visit still made** (e.g. `V0000001`: Duration=31, ActualStart populated) rather than no-show. The `MissType` column (added in B2, four values) is the canonical disambiguator:
   - `None` — Status=Completed (13,973 rows)
@@ -80,7 +79,7 @@ Whenever any CSV under `aurora_ni_nhsct_dataset/` changes, refresh the `.pbix` a
 Standard checklist per CSV batch:
 
 1. Open `aurora_ni_nhsct_dataset/aurora_nhsct.pbix` in Power BI Desktop.
-2. **Home → Refresh All.** Watch for query errors. The most common cause is a date column whose format changed — fix the affected query's Power Query `Changed Type` / `Source` step (set `Locale = "en-GB"` or change the source format to ISO).
+2. **Home → Refresh All.** Watch for query errors. If a date column fails to parse, simplify the affected query's Power Query `Changed Type` step (CSVs are all ISO `YYYY-MM-DD` since B3; no locale parameter required).
 3. Walk every dashboard page (Executive KPI, Operations, Runs & Rotas, Workforce, Finance, Compliance & Quality) and confirm:
    - No visual shows an error icon.
    - Slicers aren't orphaned (their pre-selected values still exist in the data).

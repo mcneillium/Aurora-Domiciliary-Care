@@ -1,61 +1,61 @@
 StaffID,Forename,Surname,FullName,Role,Email,Phone,StartDate,ContractedHours,Status,BaseArea
-S001,Ciaran,O'Donnell,Ciaran O'Donnell,Carer,ciaran.o'donnell@aurora.care,028 590 9919,24/04/2023,30,Active,Ballycastle
-S002,Declan,O'Donnell,Declan O'Donnell,Carer,declan.o'donnell@aurora.care,028 173 5835,05/06/2023,20,Active,Portglenone
-S003,Maeve,McDermott,Maeve McDermott,Carer,maeve.mcdermott@aurora.care,028 151 3178,15/10/2023,30,Active,Bellaghy
-S004,Lauren,McLaughlin,Lauren McLaughlin,Carer,lauren.mclaughlin@aurora.care,028 304 0897,09/11/2023,30,Active,Bellaghy
-S005,Ellen,McDermott,Ellen McDermott,Carer,ellen.mcdermott@aurora.care,028 502 7681,27/08/2023,16,Active,Ballymoney
-S006,Maeve,O'Kane,Maeve O'Kane,Carer,maeve.o'kane@aurora.care,028 244 6577,05/10/2023,40,Active,Ballycastle
-S007,Liam,O'Kane,Liam O'Kane,Carer,liam.o'kane@aurora.care,028 829 6879,12/04/2023,40,Active,Bellaghy
-S008,Shane,Maguire,Shane Maguire,Carer,shane.maguire@aurora.care,028 276 1932,02/09/2023,16,Active,Whitehead
-S009,Aoife,Dallas,Aoife Dallas,Carer,aoife.dallas@aurora.care,028 140 9252,20/11/2023,20,Active,Toomebridge
-S010,Niamh,Maguire,Niamh Maguire,Carer,niamh.maguire@aurora.care,028 116 6521,08/09/2023,35,Active,Moneymore
-S011,Padraig,McKenna,Padraig McKenna,Carer,padraig.mckenna@aurora.care,028 503 1171,06/02/2023,40,Active,Larne
-S012,Lauren,McLaughlin,Lauren McLaughlin,Carer,lauren.mclaughlin@aurora.care,028 419 6054,06/09/2023,16,Active,Portstewart
-S013,Patrick,Maguire,Patrick Maguire,Carer,patrick.maguire@aurora.care,028 581 0777,16/11/2023,30,Active,Portrush
-S014,Grainne,O'Kane,Grainne O'Kane,Carer,grainne.o'kane@aurora.care,028 849 5747,26/12/2023,16,Active,Magherafelt
-S015,Aoife,O'Kane,Aoife O'Kane,Carer,aoife.o'kane@aurora.care,028 762 7160,15/06/2023,40,Active,Antrim
-S016,Conor,Quinn,Conor Quinn,Carer,conor.quinn@aurora.care,028 581 9138,10/02/2023,30,Active,Carrickfergus
-S017,Ronan,McAfee,Ronan McAfee,Scheduler,ronan.mcafee@aurora.care,028 489 7761,01/02/2023,40,Active,Portstewart
-S018,Ryan,McGrath,Ryan McGrath,Carer,ryan.mcgrath@aurora.care,028 453 1392,21/11/2023,24,Active,Antrim
-S019,Niamh,McAfee,Niamh McAfee,Senior Carer,niamh.mcafee@aurora.care,028 545 5121,16/03/2023,40,Active,Bushmills
-S020,Ryan,McKenna,Ryan McKenna,Carer,ryan.mckenna@aurora.care,028 690 7359,11/07/2023,16,Active,Coleraine
-S021,Eoin,Daly,Eoin Daly,Carer,eoin.daly@aurora.care,028 249 9123,11/04/2023,20,Active,Moneymore
-S022,Darragh,O'Connor,Darragh O'Connor,Carer,darragh.o'connor@aurora.care,028 296 2603,05/10/2023,16,Active,Portstewart
-S023,Fiona,O'Donnell,Fiona O'Donnell,Senior Carer,fiona.o'donnell@aurora.care,028 125 3018,02/06/2023,30,Active,Toomebridge
-S024,Padraig,McLaughlin,Padraig McLaughlin,Senior Carer,padraig.mclaughlin@aurora.care,028 635 1317,17/09/2023,16,Active,Ballyclare
-S025,Aine,McCormick,Aine McCormick,Carer,aine.mccormick@aurora.care,028 781 0193,09/02/2023,35,Active,Ballymoney
-S026,Padraig,Hughes,Padraig Hughes,Carer,padraig.hughes@aurora.care,028 781 1522,14/04/2023,16,Active,Garvagh
-S027,Liam,Larkin,Liam Larkin,Senior Carer,liam.larkin@aurora.care,028 985 7257,09/04/2023,16,Active,Cullybackey
-S028,Fiona,Dallas,Fiona Dallas,Carer,fiona.dallas@aurora.care,028 579 7869,10/08/2023,30,Active,Maghera
-S029,Eoin,Feeney,Eoin Feeney,Carer,eoin.feeney@aurora.care,028 627 5066,21/02/2023,35,Active,Coagh
-S030,Declan,McKenna,Declan McKenna,Carer,declan.mckenna@aurora.care,028 664 2517,08/08/2023,16,Active,Cullybackey
-S031,Ronan,McNeill,Ronan McNeill,Carer,ronan.mcneill@aurora.care,028 703 2958,07/06/2023,24,Active,Carrickfergus
-S032,Declan,O'Kane,Declan O'Kane,Scheduler,declan.o'kane@aurora.care,028 975 1029,09/04/2023,16,Active,Toomebridge
-S033,Eoin,McLaughlin,Eoin McLaughlin,Senior Carer,eoin.mclaughlin@aurora.care,028 797 5915,18/10/2023,24,Active,Coleraine
-S034,Patrick,McCann,Patrick McCann,Carer,patrick.mccann@aurora.care,028 663 0632,28/11/2023,40,Active,Ballyclare
-S035,Shane,McFaul,Shane McFaul,Carer,shane.mcfaul@aurora.care,028 275 9652,15/06/2023,24,Active,Toomebridge
-S036,Aisling,McNeill,Aisling McNeill,Carer,aisling.mcneill@aurora.care,028 546 7885,13/12/2023,16,Active,Carrickfergus
-S037,Ryan,Donnelly,Ryan Donnelly,Scheduler,ryan.donnelly@aurora.care,028 549 0109,08/01/2023,24,Active,Maghera
-S038,Ciara,Hill,Ciara Hill,Carer,ciara.hill@aurora.care,028 938 6720,03/01/2023,40,Active,Toomebridge
-S039,Aine,Hill,Aine Hill,Carer,aine.hill@aurora.care,028 692 3119,18/07/2023,35,Active,Whitehead
-S040,Lauren,McBride,Lauren McBride,Carer,lauren.mcbride@aurora.care,028 479 7278,26/08/2023,24,Active,Coagh
-S041,Eimear,Feeney,Eimear Feeney,Carer,eimear.feeney@aurora.care,028 332 7966,19/12/2023,20,Active,Portstewart
-S042,Niamh,O'Donnell,Niamh O'Donnell,Carer,niamh.o'donnell@aurora.care,028 674 4351,11/10/2023,24,Active,Ballymoney
-S043,Ryan,McFaul,Ryan McFaul,Carer,ryan.mcfaul@aurora.care,028 146 9668,03/10/2023,35,Active,Randalstown
-S044,Aisling,McDermott,Aisling McDermott,Carer,aisling.mcdermott@aurora.care,028 400 1378,09/08/2023,40,Active,Antrim
-S045,Lauren,Hill,Lauren Hill,Carer,lauren.hill@aurora.care,028 882 9783,22/04/2023,40,Active,Moneymore
-S046,Aisling,Boyle,Aisling Boyle,Carer,aisling.boyle@aurora.care,028 959 1753,05/05/2023,20,Active,Toomebridge
-S047,Sean,McKenna,Sean McKenna,Carer,sean.mckenna@aurora.care,028 446 9072,10/11/2023,40,Active,Ahoghill
-S048,Sean,Kelly,Sean Kelly,Carer,sean.kelly@aurora.care,028 949 0672,25/12/2023,35,Active,Bushmills
-S049,Ciaran,O'Donnell,Ciaran O'Donnell,Carer,ciaran.o'donnell@aurora.care,028 426 5553,19/09/2023,24,Active,Greenisland
-S050,Patrick,McBride,Patrick McBride,Carer,patrick.mcbride@aurora.care,028 809 7489,16/01/2023,35,Active,Ahoghill
-S051,Conor,McNeill,Conor McNeill,Carer,conor.mcneill@aurora.care,028 705 6385,24/10/2023,20,Active,Portstewart
-S052,Ryan,Daly,Ryan Daly,Carer,ryan.daly@aurora.care,028 676 6797,05/04/2023,24,Active,Cullybackey
-S053,Lauren,Dallas,Lauren Dallas,Carer,lauren.dallas@aurora.care,028 137 9216,24/10/2023,35,Active,Cullybackey
-S054,Ryan,Donnelly,Ryan Donnelly,Carer,ryan.donnelly@aurora.care,028 876 1306,27/05/2023,30,Active,Garvagh
-S055,Ciara,Kelly,Ciara Kelly,Carer,ciara.kelly@aurora.care,028 483 5462,16/03/2023,30,Active,Coagh
-S056,Declan,McDermott,Declan McDermott,Scheduler,declan.mcdermott@aurora.care,028 318 3534,10/10/2023,35,Active,Larne
-S057,Fiona,Feeney,Fiona Feeney,Senior Carer,fiona.feeney@aurora.care,028 217 8685,26/03/2023,40,Active,Ballymena
-S058,Saoirse,McBride,Saoirse McBride,Senior Carer,saoirse.mcbride@aurora.care,028 422 1081,04/03/2023,16,Active,Maghera
-S059,Eimear,Daly,Eimear Daly,Carer,eimear.daly@aurora.care,028 290 0287,16/10/2023,24,Active,Cookstown
-S060,Shane,Boyle,Shane Boyle,Carer,shane.boyle@aurora.care,028 154 0085,03/07/2023,24,Active,Portglenone
+S001,Ciaran,O'Donnell,Ciaran O'Donnell,Carer,ciaran.o'donnell@aurora.care,028 590 9919,2023-04-24,30,Active,Ballycastle
+S002,Declan,O'Donnell,Declan O'Donnell,Carer,declan.o'donnell@aurora.care,028 173 5835,2023-06-05,20,Active,Portglenone
+S003,Maeve,McDermott,Maeve McDermott,Carer,maeve.mcdermott@aurora.care,028 151 3178,2023-10-15,30,Active,Bellaghy
+S004,Lauren,McLaughlin,Lauren McLaughlin,Carer,lauren.mclaughlin@aurora.care,028 304 0897,2023-11-09,30,Active,Bellaghy
+S005,Ellen,McDermott,Ellen McDermott,Carer,ellen.mcdermott@aurora.care,028 502 7681,2023-08-27,16,Active,Ballymoney
+S006,Maeve,O'Kane,Maeve O'Kane,Carer,maeve.o'kane@aurora.care,028 244 6577,2023-10-05,40,Active,Ballycastle
+S007,Liam,O'Kane,Liam O'Kane,Carer,liam.o'kane@aurora.care,028 829 6879,2023-04-12,40,Active,Bellaghy
+S008,Shane,Maguire,Shane Maguire,Carer,shane.maguire@aurora.care,028 276 1932,2023-09-02,16,Active,Whitehead
+S009,Aoife,Dallas,Aoife Dallas,Carer,aoife.dallas@aurora.care,028 140 9252,2023-11-20,20,Active,Toomebridge
+S010,Niamh,Maguire,Niamh Maguire,Carer,niamh.maguire@aurora.care,028 116 6521,2023-09-08,35,Active,Moneymore
+S011,Padraig,McKenna,Padraig McKenna,Carer,padraig.mckenna@aurora.care,028 503 1171,2023-02-06,40,Active,Larne
+S012,Lauren,McLaughlin,Lauren McLaughlin,Carer,lauren.mclaughlin@aurora.care,028 419 6054,2023-09-06,16,Active,Portstewart
+S013,Patrick,Maguire,Patrick Maguire,Carer,patrick.maguire@aurora.care,028 581 0777,2023-11-16,30,Active,Portrush
+S014,Grainne,O'Kane,Grainne O'Kane,Carer,grainne.o'kane@aurora.care,028 849 5747,2023-12-26,16,Active,Magherafelt
+S015,Aoife,O'Kane,Aoife O'Kane,Carer,aoife.o'kane@aurora.care,028 762 7160,2023-06-15,40,Active,Antrim
+S016,Conor,Quinn,Conor Quinn,Carer,conor.quinn@aurora.care,028 581 9138,2023-02-10,30,Active,Carrickfergus
+S017,Ronan,McAfee,Ronan McAfee,Scheduler,ronan.mcafee@aurora.care,028 489 7761,2023-02-01,40,Active,Portstewart
+S018,Ryan,McGrath,Ryan McGrath,Carer,ryan.mcgrath@aurora.care,028 453 1392,2023-11-21,24,Active,Antrim
+S019,Niamh,McAfee,Niamh McAfee,Senior Carer,niamh.mcafee@aurora.care,028 545 5121,2023-03-16,40,Active,Bushmills
+S020,Ryan,McKenna,Ryan McKenna,Carer,ryan.mckenna@aurora.care,028 690 7359,2023-07-11,16,Active,Coleraine
+S021,Eoin,Daly,Eoin Daly,Carer,eoin.daly@aurora.care,028 249 9123,2023-04-11,20,Active,Moneymore
+S022,Darragh,O'Connor,Darragh O'Connor,Carer,darragh.o'connor@aurora.care,028 296 2603,2023-10-05,16,Active,Portstewart
+S023,Fiona,O'Donnell,Fiona O'Donnell,Senior Carer,fiona.o'donnell@aurora.care,028 125 3018,2023-06-02,30,Active,Toomebridge
+S024,Padraig,McLaughlin,Padraig McLaughlin,Senior Carer,padraig.mclaughlin@aurora.care,028 635 1317,2023-09-17,16,Active,Ballyclare
+S025,Aine,McCormick,Aine McCormick,Carer,aine.mccormick@aurora.care,028 781 0193,2023-02-09,35,Active,Ballymoney
+S026,Padraig,Hughes,Padraig Hughes,Carer,padraig.hughes@aurora.care,028 781 1522,2023-04-14,16,Active,Garvagh
+S027,Liam,Larkin,Liam Larkin,Senior Carer,liam.larkin@aurora.care,028 985 7257,2023-04-09,16,Active,Cullybackey
+S028,Fiona,Dallas,Fiona Dallas,Carer,fiona.dallas@aurora.care,028 579 7869,2023-08-10,30,Active,Maghera
+S029,Eoin,Feeney,Eoin Feeney,Carer,eoin.feeney@aurora.care,028 627 5066,2023-02-21,35,Active,Coagh
+S030,Declan,McKenna,Declan McKenna,Carer,declan.mckenna@aurora.care,028 664 2517,2023-08-08,16,Active,Cullybackey
+S031,Ronan,McNeill,Ronan McNeill,Carer,ronan.mcneill@aurora.care,028 703 2958,2023-06-07,24,Active,Carrickfergus
+S032,Declan,O'Kane,Declan O'Kane,Scheduler,declan.o'kane@aurora.care,028 975 1029,2023-04-09,16,Active,Toomebridge
+S033,Eoin,McLaughlin,Eoin McLaughlin,Senior Carer,eoin.mclaughlin@aurora.care,028 797 5915,2023-10-18,24,Active,Coleraine
+S034,Patrick,McCann,Patrick McCann,Carer,patrick.mccann@aurora.care,028 663 0632,2023-11-28,40,Active,Ballyclare
+S035,Shane,McFaul,Shane McFaul,Carer,shane.mcfaul@aurora.care,028 275 9652,2023-06-15,24,Active,Toomebridge
+S036,Aisling,McNeill,Aisling McNeill,Carer,aisling.mcneill@aurora.care,028 546 7885,2023-12-13,16,Active,Carrickfergus
+S037,Ryan,Donnelly,Ryan Donnelly,Scheduler,ryan.donnelly@aurora.care,028 549 0109,2023-01-08,24,Active,Maghera
+S038,Ciara,Hill,Ciara Hill,Carer,ciara.hill@aurora.care,028 938 6720,2023-01-03,40,Active,Toomebridge
+S039,Aine,Hill,Aine Hill,Carer,aine.hill@aurora.care,028 692 3119,2023-07-18,35,Active,Whitehead
+S040,Lauren,McBride,Lauren McBride,Carer,lauren.mcbride@aurora.care,028 479 7278,2023-08-26,24,Active,Coagh
+S041,Eimear,Feeney,Eimear Feeney,Carer,eimear.feeney@aurora.care,028 332 7966,2023-12-19,20,Active,Portstewart
+S042,Niamh,O'Donnell,Niamh O'Donnell,Carer,niamh.o'donnell@aurora.care,028 674 4351,2023-10-11,24,Active,Ballymoney
+S043,Ryan,McFaul,Ryan McFaul,Carer,ryan.mcfaul@aurora.care,028 146 9668,2023-10-03,35,Active,Randalstown
+S044,Aisling,McDermott,Aisling McDermott,Carer,aisling.mcdermott@aurora.care,028 400 1378,2023-08-09,40,Active,Antrim
+S045,Lauren,Hill,Lauren Hill,Carer,lauren.hill@aurora.care,028 882 9783,2023-04-22,40,Active,Moneymore
+S046,Aisling,Boyle,Aisling Boyle,Carer,aisling.boyle@aurora.care,028 959 1753,2023-05-05,20,Active,Toomebridge
+S047,Sean,McKenna,Sean McKenna,Carer,sean.mckenna@aurora.care,028 446 9072,2023-11-10,40,Active,Ahoghill
+S048,Sean,Kelly,Sean Kelly,Carer,sean.kelly@aurora.care,028 949 0672,2023-12-25,35,Active,Bushmills
+S049,Ciaran,O'Donnell,Ciaran O'Donnell,Carer,ciaran.o'donnell@aurora.care,028 426 5553,2023-09-19,24,Active,Greenisland
+S050,Patrick,McBride,Patrick McBride,Carer,patrick.mcbride@aurora.care,028 809 7489,2023-01-16,35,Active,Ahoghill
+S051,Conor,McNeill,Conor McNeill,Carer,conor.mcneill@aurora.care,028 705 6385,2023-10-24,20,Active,Portstewart
+S052,Ryan,Daly,Ryan Daly,Carer,ryan.daly@aurora.care,028 676 6797,2023-04-05,24,Active,Cullybackey
+S053,Lauren,Dallas,Lauren Dallas,Carer,lauren.dallas@aurora.care,028 137 9216,2023-10-24,35,Active,Cullybackey
+S054,Ryan,Donnelly,Ryan Donnelly,Carer,ryan.donnelly@aurora.care,028 876 1306,2023-05-27,30,Active,Garvagh
+S055,Ciara,Kelly,Ciara Kelly,Carer,ciara.kelly@aurora.care,028 483 5462,2023-03-16,30,Active,Coagh
+S056,Declan,McDermott,Declan McDermott,Scheduler,declan.mcdermott@aurora.care,028 318 3534,2023-10-10,35,Active,Larne
+S057,Fiona,Feeney,Fiona Feeney,Senior Carer,fiona.feeney@aurora.care,028 217 8685,2023-03-26,40,Active,Ballymena
+S058,Saoirse,McBride,Saoirse McBride,Senior Carer,saoirse.mcbride@aurora.care,028 422 1081,2023-03-04,16,Active,Maghera
+S059,Eimear,Daly,Eimear Daly,Carer,eimear.daly@aurora.care,028 290 0287,2023-10-16,24,Active,Cookstown
+S060,Shane,Boyle,Shane Boyle,Carer,shane.boyle@aurora.care,028 154 0085,2023-07-03,24,Active,Portglenone
