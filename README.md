@@ -2,6 +2,8 @@
 
 A portfolio/demo analytics project for a fictional Northern Irish domiciliary care provider, modelled on the Northern Health & Social Care Trust (NHSCT) footprint. No build, lint, or test pipeline — this repo is a bundle of synthetic data and BI artefacts demonstrating what a care-sector analytics platform looks like end-to-end.
 
+Case study: [paulmartinmcneill.com/projects/aurora-nhs-transformation](https://paulmartinmcneill.com/projects/aurora-nhs-transformation/). The same fictional provider runs the [Aurora care management app](https://paulmartinmcneill.com/projects/ai-social-healthcare-platform/) (live vitals monitoring and an explainable admission-risk model).
+
 For repo-internal guidance and gotchas, see [`CLAUDE.md`](CLAUDE.md).
 
 ## What this is
